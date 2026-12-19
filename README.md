@@ -17,3 +17,9 @@ Yönetici izni gerekmez. 64 bit Intel/AMD Windows içindir. Program Windows sert
 Güncelleme: `revibot update` veya Ayarlar → Modeller → Güncelle.
 
 Kaldırma: `revibot uninstall` (veriler kalır). Bütün sürümler: [Releases](https://github.com/atmaca58/revibot-downloads/releases)
+
+## Gizlilik
+
+revibot bilgisayarına kurulur ve orada çalışır. Hakkında hiçbir bilgi toplamayız, telemetri yoktur. Ajana yazdıkların seçtiğin motorun sağlayıcısına ve senin bağladığın hizmetlere gider, bize gelmez. Ayrıntı: [Gizlilik](GIZLILIK.md) · [Kullanım koşulları](KULLANIM.md)
+
+Sorun bildirmek için uygulamada Ayarlar → Gizlilik ve destek → Sorun bildir. Bildirimler herkese açıktır.
